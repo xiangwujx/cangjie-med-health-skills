@@ -50,13 +50,13 @@
 | 42 | 沙希尔·里兹克、玛吉·芬克《命在蛋白质》 | 已蒸馏 8 张 | `books/p042-ming-zai-dan-bai-zhi/` |
 | 43 | 牧田善二《饮食术1、2：实践宝典》 | 已蒸馏 8 张 | `books/p043-yin-shi-shu-1-2-shi-jian/` |
 | 44 | 石黑成治《少食生活》 | 已蒸馏 9 张 | `books/p044-shao-shi-sheng-huo/` |
-| 45 | 米格尔·埃尔南、詹姆斯·罗宾斯《因果推断：What If》 | 待蒸馏 | `books/p045-yin-guo-tui-duan-what-if/` |
+| 45 | 米格尔·埃尔南、詹姆斯·罗宾斯《因果推断：What If》 | 已蒸馏 10 张 | `books/p045-yin-guo-tui-duan-what-if/` |
 | 46 | 约翰·斯诺《论霍乱的传播方式》 | 已蒸馏 8 张 | `books/p046-lun-huo-luan-de-chuan-bo/` |
 | 47 | 约翰·瑞迪《运动改造大脑》 | 已蒸馏 9 张 | `books/p047-yun-dong-gai-zao-da-nao/` |
 | 48 | 罗伯特·萨波斯基《为什么斑马不得胃溃疡》 | 已蒸馏 8 张 | `books/p048-wei-shen-me-ban-ma-bu-de/` |
 | 49 | 罗斯曼等《现代流行病学》 | 已蒸馏 10 张 | `books/p049-xian-dai-liu-xing-bing-xue/` |
 | 50 | 范·图勒肯《超加工人群》 | 已蒸馏 11 张 | `books/p050-chao-jia-gong-ren-qun/` |
-| 51 | 迈克尔·格雷格《救命！逆转和预防致命疾病的科学饮食》 | 待蒸馏 | `books/p051-jiu-ming-ni-zhuan-he-yu/` |
+| 51 | 迈克尔·格雷格《救命！逆转和预防致命疾病的科学饮食》 | 已蒸馏 9 张 | `books/p051-jiu-ming-ni-zhuan-he-yu/` |
 | 52 | 迈克尔·波伦《杂食者的两难》 | 已蒸馏 10 张 | `books/p052-za-shi-zhe-de-liang-nan/` |
 | 53 | 迈克尔·马尔莫《健康鸿沟》 | 已蒸馏 8 张 | `books/p053-jian-kang-hong-gou/` |
 | 54 | 迈克尔·马尔莫《地位决定你的健康》 | 已蒸馏 8 张 | `books/p054-di-wei-jue-ding-ni-de-jian/` |
@@ -66,10 +66,10 @@
 | 58 | 马修·沃克《我们为什么要睡觉》 | 已蒸馏 10 张 | `books/p058-wo-men-wei-shen-me-yao-shui/` |
 | 59 | 鲁道夫·魏尔啸《细胞病理学》 | 已蒸馏 8 张 | `books/p059-xi-bao-bing-li-xue/` |
 
-共 59 本。底本为 `E:\吴翔\书籍\哲学书\名著简牍\生命健康与医学\` 下的解析稿（.md 优先，同名 .md/.docx 取 .md）。
+共 59 本、543 张 SKILL 卡（每册 8–12 张，7 张为下限）。底本为 `E:\吴翔\书籍\哲学书\名著简牍\生命健康与医学\` 下的解析稿（.md 优先，同名 .md/.docx 取 .md）。
 
 ## 使用说明
 
 - 卡片遵循统一结构：`R`（原著锚点与转述）/`I`（方法论骨架）/`A1`（原著中的应用）/`A2`（触发场景）/`E`（可执行步骤）/`B`（边界），并附 `related_skills` 与审计信息。
-- 原著解释与当代操作化严格分开：R 段为解析稿的中文转述，不是逐字引文；当代社会调查、政策评估与田野实务的应用须另行标注为迁移。
+- 原著解释与当代操作化严格分开：R 段为解析稿的中文转述，不是逐字引文；当代临床操作、运动与膳食处方、公共卫生决策的迁移应用须另行标注，并受临床指南与执业规范约束。
 - 每册索引见该册 `SKILL-INDEX.md`；总索引见 [SKILL-INDEX.md](SKILL-INDEX.md)。
