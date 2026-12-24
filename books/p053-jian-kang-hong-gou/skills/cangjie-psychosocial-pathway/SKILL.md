@@ -5,7 +5,7 @@ description: |
 source_book: 迈克尔·马尔莫《健康鸿沟》
 source_chapter: 机制
 tags: [marmot, mechanism, pathway, cangjie]
-related_skills: [cangjie-status-syndrome, cangjie-marmot-evidence-base]
+related_skills: [cangjie-social-gradient, cangjie-marmot-evidence-base]
 ---
 
 # 心理社会通路：从处境到身体
@@ -51,7 +51,7 @@ related_skills: [cangjie-status-syndrome, cangjie-marmot-evidence-base]
 
 ## 相关 Skills
 
-- `cangjie-status-syndrome`
+- `cangjie-social-gradient`
 - `cangjie-marmot-evidence-base`
 
 ## 审计信息

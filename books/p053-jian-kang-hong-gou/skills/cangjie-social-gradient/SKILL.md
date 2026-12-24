@@ -5,7 +5,7 @@ description: |
 source_book: 迈克尔·马尔莫《健康鸿沟》
 source_chapter: 梯度的形状
 tags: [marmot, gradient, evidence, cangjie]
-related_skills: [cangjie-health-gap, cangjie-status-syndrome]
+related_skills: [cangjie-health-gap, cangjie-life-course]
 ---
 
 # 社会梯度：每一级都比下一级更健康
@@ -52,7 +52,7 @@ related_skills: [cangjie-health-gap, cangjie-status-syndrome]
 ## 相关 Skills
 
 - `cangjie-health-gap`
-- `cangjie-status-syndrome`
+- `cangjie-life-course`
 
 ## 审计信息
 
