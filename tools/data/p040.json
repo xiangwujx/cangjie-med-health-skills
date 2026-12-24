@@ -83,7 +83,7 @@
    "desc": "当讨论维生素补充剂时使用：三步——指出普通人群从膳食获取通常足够、说明补剂适用于明确缺乏或特殊生理阶段、再看「多吃更保险」的误区与过量风险；判据是「食物优先一句＋适用情形一句＋过量风险一句」。不适用于特定疾病的补充治疗。英文触发：food first, supplements when needed.",
    "chapter": "补剂",
    "tags": ["willett", "supplement", "practice", "cangjie"],
-   "related": ["cangjie-cohort-evidence", "cangjie-alcohol- nuance"],
+   "related": ["cangjie-cohort-evidence", "cangjie-alcohol-nuance"],
    "r": "解析稿据合规说明指出：本书为哈佛医学院健康饮食指南类通识著作（合规说明〔模型〕）。",
    "i": "不缺就别补。",
    "a1": "解析稿明列本书性质（合规说明）。",

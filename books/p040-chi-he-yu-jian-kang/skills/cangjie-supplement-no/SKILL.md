@@ -5,7 +5,7 @@ description: |
 source_book: 沃尔特·威利特《吃、喝与健康》
 source_chapter: 补剂
 tags: [willett, supplement, practice, cangjie]
-related_skills: [cangjie-cohort-evidence, cangjie-alcohol- nuance]
+related_skills: [cangjie-cohort-evidence, cangjie-alcohol-nuance]
 ---
 
 # 多数人不必吃补剂
@@ -52,7 +52,7 @@ related_skills: [cangjie-cohort-evidence, cangjie-alcohol- nuance]
 ## 相关 Skills
 
 - `cangjie-cohort-evidence`
-- `cangjie-alcohol- nuance`
+- `cangjie-alcohol-nuance`
 
 ## 审计信息
 
