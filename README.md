@@ -42,9 +42,9 @@
 | 34 | 彼得·阿提亚《超越》 | 已蒸馏 10 张 | `books/p034-chao-yue/` |
 | 35 | 悉达多·穆克吉《医学的悖论》 | 已蒸馏 8 张 | `books/p035-yi-xue-de-bei-lun/` |
 | 36 | 悉达多·穆克吉《癌症传》 | 已蒸馏 8 张 | `books/p036-ai-zheng-chuan/` |
-| 37 | 戴维·路德维格《总是饿？》 | 待蒸馏 | `books/p037-zong-shi-e/` |
-| 38 | 斯蒂芬·佩内里等《身体重置》 | 待蒸馏 | `books/p038-shen-ti-zhong-zhi/` |
-| 39 | 杰西·安佐斯佩《控糖革命》 | 待蒸馏 | `books/p039-kong-tang-ge-ming/` |
+| 37 | 戴维·路德维格《总是饿？》 | 已蒸馏 7 张 | `books/p037-zong-shi-e/` |
+| 38 | 斯蒂芬·佩内里等《身体重置》 | 已蒸馏 9 张 | `books/p038-shen-ti-zhong-zhi/` |
+| 39 | 杰西·安佐斯佩《控糖革命》 | 已蒸馏 8 张 | `books/p039-kong-tang-ge-ming/` |
 | 40 | 沃尔特·威利特《吃、喝与健康》 | 待蒸馏 | `books/p040-chi-he-yu-jian-kang/` |
 | 41 | 沃尔特·隆哥《长寿饮食》 | 待蒸馏 | `books/p041-chang-shou-yin-shi/` |
 | 42 | 沙希尔·里兹克、玛吉·芬克《命在蛋白质》 | 待蒸馏 | `books/p042-ming-zai-dan-bai-zhi/` |
