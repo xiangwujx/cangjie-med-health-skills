@@ -21,9 +21,9 @@
 | 13 | WHO《用一代人时间弥合差距》 | 已蒸馏 10 张 | `books/p013-yong-yi-dai-ren-shi-jian-mi/` |
 | 14 | de Grey《终结衰老》 | 已蒸馏 10 张 | `books/p014-zhong-jie-shuai-lao/` |
 | 15 | 《中国居民膳食指南（2022）》 | 已蒸馏 10 张 | `books/p015-zhong-guo-ju-min-shan-shi/` |
-| 16 | 《黄帝内经》 | 待蒸馏 | `books/p016-huang-di-nei-jing/` |
-| 17 | 世界卫生组织《身体活动与久坐行为指南》 | 待蒸馏 | `books/p017-shen-ti-huo-dong-yu-jiu-zuo/` |
-| 18 | 中村丁次《临床营养学家中村丁次解读日本营养》 | 待蒸馏 | `books/p018-lin-chuang-ying-yang-xue/` |
+| 16 | 《黄帝内经》 | 已蒸馏 10 张 | `books/p016-huang-di-nei-jing/` |
+| 17 | 世界卫生组织《身体活动与久坐行为指南》 | 已蒸馏 10 张 | `books/p017-shen-ti-huo-dong-yu-jiu-zuo/` |
+| 18 | 中村丁次《临床营养学家中村丁次解读日本营养》 | 已蒸馏 9 张 | `books/p018-lin-chuang-ying-yang-xue/` |
 | 19 | 丹尼尔·利伯曼《运动的身体》 | 待蒸馏 | `books/p019-yun-dong-de-shen-ti/` |
 | 20 | 丹尼斯·伯基特《纤维假说》 | 待蒸馏 | `books/p020-xian-wei-jia-shuo/` |
 | 21 | 克洛德·贝尔纳《实验医学研究导论》 | 待蒸馏 | `books/p021-shi-yan-yi-xue-yan-jiu-dao/` |
