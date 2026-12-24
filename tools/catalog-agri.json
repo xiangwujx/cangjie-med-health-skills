@@ -1,0 +1,130 @@
+[
+ {
+  "idx": "p060",
+  "dir": "p060-zuo-wu-jin-hua-shi-ying-xing-yu-chan-liang",
+  "label": "L.T.埃文斯《作物进化、适应性与产量》",
+  "author": "L.T.埃文斯",
+  "title": "作物进化、适应性与产量",
+  "src": "L.T.埃文斯《作物进化、适应性与产量》SY.md"
+ },
+ {
+  "idx": "p061",
+  "dir": "p061-shi-pin-an-quan-guan-li",
+  "label": "亚斯敏·莫塔杰米（编）《食品安全管理》",
+  "author": "亚斯敏·莫塔杰米（编）",
+  "title": "食品安全管理",
+  "src": "亚斯敏·莫塔杰米（编）《食品安全管理》FY.md"
+ },
+ {
+  "idx": "p062",
+  "dir": "p062-shi-wu-yu-chu-yi-chu-fang-li-de-ke-xue-yu-wen-hua",
+  "label": "哈罗德·麦吉《食物与厨艺：厨房里的科学与文化》",
+  "author": "哈罗德·麦吉",
+  "title": "食物与厨艺：厨房里的科学与文化",
+  "src": "哈罗德·麦吉《食物与厨艺：厨房里的科学与文化》SY.md"
+ },
+ {
+  "idx": "p063",
+  "dir": "p063-shi-pin-wei-sheng-wu-xue",
+  "label": "威廉·弗雷泽、丹尼斯·韦斯特霍夫《食品微生物学》",
+  "author": "威廉·弗雷泽、丹尼斯·韦斯特霍夫",
+  "title": "食品微生物学",
+  "src": "威廉·弗雷泽、丹尼斯·韦斯特霍夫《食品微生物学》FY.md"
+ },
+ {
+  "idx": "p064",
+  "dir": "p064-tu-rang-de-xing-zhi-yu-guan-li",
+  "label": "尼尔·布雷迪、雷·韦尔《土壤的性质与管理》",
+  "author": "尼尔·布雷迪、雷·韦尔",
+  "title": "土壤的性质与管理",
+  "src": "尼尔·布雷迪、雷·韦尔《土壤的性质与管理》FY.md"
+ },
+ {
+  "idx": "p065",
+  "dir": "p065-nong-zheng-quan-shu",
+  "label": "徐光启《农政全书》",
+  "author": "徐光启",
+  "title": "农政全书",
+  "src": "徐光启《农政全书》SY.md"
+ },
+ {
+  "idx": "p066",
+  "dir": "p066-nong-ye-sheng-tai-xue-ke-chi-xu-shi-wu-xi-tong-de-sheng-tai-xue",
+  "label": "斯蒂芬·格利斯曼《农业生态学：可持续食物系统的生态学》",
+  "author": "斯蒂芬·格利斯曼",
+  "title": "农业生态学：可持续食物系统的生态学",
+  "src": "斯蒂芬·格利斯曼《农业生态学：可持续食物系统的生态学》FY.md"
+ },
+ {
+  "idx": "p067",
+  "dir": "p067-nong-ye-sheng-tai-xue-ke-chi-xu-nong-ye-yu-shi-wu-xi-tong",
+  "label": "朱尔斯·普雷蒂《农业生态学：可持续农业与食物系统》",
+  "author": "朱尔斯·普雷蒂",
+  "title": "农业生态学：可持续农业与食物系统",
+  "src": "朱尔斯·普雷蒂《农业生态学：可持续农业与食物系统》FY.md"
+ },
+ {
+  "idx": "p068",
+  "dir": "p068-zhi-wu-sheng-li-xue-yu-fa-yu-sheng-wu-xue",
+  "label": "林肯·泰兹等《植物生理学与发育生物学》",
+  "author": "林肯·泰兹等",
+  "title": "植物生理学与发育生物学",
+  "src": "林肯·泰兹等《植物生理学与发育生物学》FY.md"
+ },
+ {
+  "idx": "p069",
+  "dir": "p069-wei-yang-shi-jie-er-shi-yi-shi-ji-de-tiao-zhan",
+  "label": "瓦茨拉夫·斯米尔《喂养世界：二十一世纪的挑战》",
+  "author": "瓦茨拉夫·斯米尔",
+  "title": "喂养世界：二十一世纪的挑战",
+  "src": "瓦茨拉夫·斯米尔《喂养世界：二十一世纪的挑战》LY.md"
+ },
+ {
+  "idx": "p070",
+  "dir": "p070-shi-pin-ke-xue",
+  "label": "诺曼·波特、约瑟夫·霍奇基斯《食品科学》",
+  "author": "诺曼·波特、约瑟夫·霍奇基斯",
+  "title": "食品科学",
+  "src": "诺曼·波特、约瑟夫·霍奇基斯《食品科学》FY.md"
+ },
+ {
+  "idx": "p071",
+  "dir": "p071-qi-min-yao-shu",
+  "label": "贾思勰《齐民要术》",
+  "author": "贾思勰",
+  "title": "齐民要术",
+  "src": "贾思勰《齐民要术》FY.md"
+ },
+ {
+  "idx": "p072",
+  "dir": "p072-fen-ni-ma-shi-pin-hua-xue",
+  "label": "达莫达兰、帕金《芬尼玛食品化学》",
+  "author": "达莫达兰、帕金",
+  "title": "芬尼玛食品化学",
+  "src": "达莫达兰、帕金《芬尼玛食品化学》LY.md"
+ },
+ {
+  "idx": "p073",
+  "dir": "p073-gao-deng-zhi-wu-de-kuang-zhi-ying-yang",
+  "label": "霍斯特·马希纳《高等植物的矿质营养》",
+  "author": "霍斯特·马希纳",
+  "title": "高等植物的矿质营养",
+  "src": "霍斯特·马希纳《高等植物的矿质营养》LY.md"
+ },
+ {
+  "idx": "p074",
+  "dir": "p074-shi-pin-zheng-zhi-xue-shi-pin-gong-ye-ru-he-ying-xiang-ying-yang-yu-jian-kang",
+  "label": "马里昂·内斯特尔《食品政治学：食品工业如何影响营养与健康》",
+  "author": "马里昂·内斯特尔",
+  "title": "食品政治学：食品工业如何影响营养与健康",
+  "src": "马里昂·内斯特尔《食品政治学：食品工业如何影响营养与健康》SY.md"
+ },
+ {
+  "idx": "p075",
+  "dir": "p075-zhi-wu-sheng-wu-hua-xue-yu-fen-zi-sheng-wu-xue",
+  "label": "鲍勃·布坎南等《植物生物化学与分子生物学》",
+  "author": "鲍勃·布坎南等",
+  "title": "植物生物化学与分子生物学",
+  "src": "鲍勃·布坎南等《植物生物化学与分子生物学》FY.md"
+ }
+]

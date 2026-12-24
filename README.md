@@ -73,3 +73,26 @@
 - 卡片遵循统一结构：`R`（原著锚点与转述）/`I`（方法论骨架）/`A1`（原著中的应用）/`A2`（触发场景）/`E`（可执行步骤）/`B`（边界），并附 `related_skills` 与审计信息。
 - 原著解释与当代操作化严格分开：R 段为解析稿的中文转述，不是逐字引文；当代临床操作、运动与膳食处方、公共卫生决策的迁移应用须另行标注，并受临床指南与执业规范约束。
 - 每册索引见该册 `SKILL-INDEX.md`；总索引见 [SKILL-INDEX.md](SKILL-INDEX.md)。
+
+## 农业与食品科学卷规模总表（16 册）
+
+本卷为并入本库的第 2 个学科卷（2026-12-24 起），源稿为「名著简牍·农业与食品科学」目录（同名 .md/.docx 取 .md，按作者与书名去重），编号接续 p060 起；上表 59 行不因本卷改动。
+
+| # | 书目 | 状态 | 目录 |
+|--|--|--|--|
+| 60 | L.T.埃文斯《作物进化、适应性与产量》 | 待蒸馏 | `books/p060-zuo-wu-jin-hua-shi-ying-xing-yu-chan-liang/` |
+| 61 | 亚斯敏·莫塔杰米（编）《食品安全管理》 | 待蒸馏 | `books/p061-shi-pin-an-quan-guan-li/` |
+| 62 | 哈罗德·麦吉《食物与厨艺：厨房里的科学与文化》 | 待蒸馏 | `books/p062-shi-wu-yu-chu-yi-chu-fang-li-de-ke-xue-yu-wen-hua/` |
+| 63 | 威廉·弗雷泽、丹尼斯·韦斯特霍夫《食品微生物学》 | 待蒸馏 | `books/p063-shi-pin-wei-sheng-wu-xue/` |
+| 64 | 尼尔·布雷迪、雷·韦尔《土壤的性质与管理》 | 待蒸馏 | `books/p064-tu-rang-de-xing-zhi-yu-guan-li/` |
+| 65 | 徐光启《农政全书》 | 待蒸馏 | `books/p065-nong-zheng-quan-shu/` |
+| 66 | 斯蒂芬·格利斯曼《农业生态学：可持续食物系统的生态学》 | 待蒸馏 | `books/p066-nong-ye-sheng-tai-xue-ke-chi-xu-shi-wu-xi-tong-de-sheng-tai-xue/` |
+| 67 | 朱尔斯·普雷蒂《农业生态学：可持续农业与食物系统》 | 待蒸馏 | `books/p067-nong-ye-sheng-tai-xue-ke-chi-xu-nong-ye-yu-shi-wu-xi-tong/` |
+| 68 | 林肯·泰兹等《植物生理学与发育生物学》 | 待蒸馏 | `books/p068-zhi-wu-sheng-li-xue-yu-fa-yu-sheng-wu-xue/` |
+| 69 | 瓦茨拉夫·斯米尔《喂养世界：二十一世纪的挑战》 | 待蒸馏 | `books/p069-wei-yang-shi-jie-er-shi-yi-shi-ji-de-tiao-zhan/` |
+| 70 | 诺曼·波特、约瑟夫·霍奇基斯《食品科学》 | 待蒸馏 | `books/p070-shi-pin-ke-xue/` |
+| 71 | 贾思勰《齐民要术》 | 待蒸馏 | `books/p071-qi-min-yao-shu/` |
+| 72 | 达莫达兰、帕金《芬尼玛食品化学》 | 待蒸馏 | `books/p072-fen-ni-ma-shi-pin-hua-xue/` |
+| 73 | 霍斯特·马希纳《高等植物的矿质营养》 | 待蒸馏 | `books/p073-gao-deng-zhi-wu-de-kuang-zhi-ying-yang/` |
+| 74 | 马里昂·内斯特尔《食品政治学：食品工业如何影响营养与健康》 | 待蒸馏 | `books/p074-shi-pin-zheng-zhi-xue-shi-pin-gong-ye-ru-he-ying-xiang-ying-yang-yu-jian-kang/` |
+| 75 | 鲍勃·布坎南等《植物生物化学与分子生物学》 | 待蒸馏 | `books/p075-zhi-wu-sheng-wu-hua-xue-yu-fen-zi-sheng-wu-xue/` |
