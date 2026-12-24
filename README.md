@@ -12,9 +12,9 @@
 | 4 | Ekirch《往昔之夜》 | 已蒸馏 10 张 | `books/p004-wang-xi-zhi-ye/` |
 | 5 | H. Gilbert Welch《过度诊断》 | 已蒸馏 10 张 | `books/p005-guo-du-zhen-duan/` |
 | 6 | I-Min Lee 主编《身体活动流行病学》 | 已蒸馏 10 张 | `books/p006-shen-ti-huo-dong-liu-xing/` |
-| 7 | López-Otín《衰老的标志》 | 待蒸馏 | `books/p007-shuai-lao-de-biao-zhi/` |
-| 8 | López-Otín《衰老的标志（2023更新版）》 | 待蒸馏 | `books/p008-shuai-lao-de-biao-zhi-2023/` |
-| 9 | Pontzer《燃烧》 | 待蒸馏 | `books/p009-ran-shao/` |
+| 7 | López-Otín《衰老的标志》 | 已蒸馏 10 张 | `books/p007-shuai-lao-de-biao-zhi/` |
+| 8 | López-Otín《衰老的标志（2023更新版）》 | 已蒸馏 10 张 | `books/p008-shuai-lao-de-biao-zhi-2023/` |
+| 9 | Pontzer《燃烧》 | 已蒸馏 9 张 | `books/p009-ran-shao/` |
 | 10 | Selye《应激》 | 待蒸馏 | `books/p010-ying-ji/` |
 | 11 | T·柯林·坎贝尔《救命饮食：中国健康调查报告》 | 待蒸馏 | `books/p011-jiu-ming-yin-shi-zhong-guo/` |
 | 12 | Veronese 2018《膳食纤维与健康结局》 | 待蒸馏 | `books/p012-shan-shi-xian-wei-yu-jian/` |
