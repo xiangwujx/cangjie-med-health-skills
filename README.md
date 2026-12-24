@@ -15,9 +15,9 @@
 | 7 | López-Otín《衰老的标志》 | 已蒸馏 10 张 | `books/p007-shuai-lao-de-biao-zhi/` |
 | 8 | López-Otín《衰老的标志（2023更新版）》 | 已蒸馏 10 张 | `books/p008-shuai-lao-de-biao-zhi-2023/` |
 | 9 | Pontzer《燃烧》 | 已蒸馏 9 张 | `books/p009-ran-shao/` |
-| 10 | Selye《应激》 | 待蒸馏 | `books/p010-ying-ji/` |
-| 11 | T·柯林·坎贝尔《救命饮食：中国健康调查报告》 | 待蒸馏 | `books/p011-jiu-ming-yin-shi-zhong-guo/` |
-| 12 | Veronese 2018《膳食纤维与健康结局》 | 待蒸馏 | `books/p012-shan-shi-xian-wei-yu-jian/` |
+| 10 | Selye《应激》 | 已蒸馏 9 张 | `books/p010-ying-ji/` |
+| 11 | T·柯林·坎贝尔《救命饮食：中国健康调查报告》 | 已蒸馏 10 张 | `books/p011-jiu-ming-yin-shi-zhong-guo/` |
+| 12 | Veronese 2018《膳食纤维与健康结局》 | 已蒸馏 10 张 | `books/p012-shan-shi-xian-wei-yu-jian/` |
 | 13 | WHO《用一代人时间弥合差距》 | 待蒸馏 | `books/p013-yong-yi-dai-ren-shi-jian-mi/` |
 | 14 | de Grey《终结衰老》 | 待蒸馏 | `books/p014-zhong-jie-shuai-lao/` |
 | 15 | 《中国居民膳食指南（2022）》 | 待蒸馏 | `books/p015-zhong-guo-ju-min-shan-shi/` |
