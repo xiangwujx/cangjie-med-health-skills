@@ -5,7 +5,7 @@ description: |
 source_book: L.T.埃文斯《作物进化、适应性与产量》
 source_chapter: 合规说明·作者正名
 tags: [evans, bibliography, verify, cangjie]
-related_skills: [cangjie-part-theme-anchor, cangjie-two-research-lines]
+related_skills: [cangjie-part-theme-anchor, cangjie-yield-potential]
 ---
 
 # 作者正名：不是「罗伯特·埃文斯」
@@ -52,7 +52,7 @@ related_skills: [cangjie-part-theme-anchor, cangjie-two-research-lines]
 ## 相关 Skills
 
 - `cangjie-part-theme-anchor`
-- `cangjie-two-research-lines`
+- `cangjie-yield-potential`
 
 ## 审计信息
 

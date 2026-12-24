@@ -10,17 +10,34 @@
    "one_line": "三种排页全不同，就只报篇和主题。",
    "desc": "当同一著作有精装、平装、中译三种排页时使用：三步——以「篇＋主题＋论证类型」定位、说明各版本页码互不通用、最后不附页码也不造数字；判据是「篇主题一句＋版本排页差异一句＋不附页码一句」。不适用于单一版本的精引。英文触发：unit-theme anchor, no pagination.",
    "chapter": "合规说明·锚点制度",
-   "tags": ["evans", "citation", "anchor", "cangjie"],
-   "related": ["cangjie-name-verification", "cangjie-anchor-crop-evolution"],
+   "tags": [
+    "evans",
+    "citation",
+    "anchor",
+    "cangjie"
+   ],
+   "related": [
+    "cangjie-name-verification",
+    "cangjie-anchor-crop-evolution"
+   ],
    "r": "解析稿据合规说明指出：以「篇＋主题＋论证类型」定位，不附页码——原书精装、平装、中译三种排页全不同（合规说明·七·锚点制度）。",
    "i": "排页一变，页码即废；篇与主题不动。",
    "a1": "解析稿明列三种排页差异与锚点规则（合规说明）。",
    "a2": "做作物学课；做引注规范；做课程讲义；做论文写作。",
-   "e": ["报篇", "报主题", "不附页码", "判一句：这条在哪一篇的哪个主题下"],
+   "e": [
+    "报篇",
+    "报主题",
+    "不附页码",
+    "判一句：这条在哪一篇的哪个主题下"
+   ],
    "out": "篇主题锚＋排页说明＋无页码声明。",
    "stop": "当据单一版本且需精引时停止此约，改标该版页。",
    "b": "★不附页码，不造数字★。",
-   "discipline": ["R 段已标锚点。", "须报篇与主题。", "须不附页码。"]
+   "discipline": [
+    "R 段已标锚点。",
+    "须报篇与主题。",
+    "须不附页码。"
+   ]
   },
   {
    "name": "cangjie-name-verification",
@@ -28,17 +45,34 @@
    "one_line": "一个传抄错的名字，会让整条引注作废。",
    "desc": "当作者名存疑时使用：三步——以权威传记与著录核名（L. T. 埃文斯，Lloyd Thomas Evans，1927—2015）、指出错名的来源（音近／传抄）、最后不沿用错名；判据是「正名一句＋错名来源一句＋不沿用一句」。不适用于姓名无争议者。英文触发：verify the author's name first.",
    "chapter": "合规说明·作者正名",
-   "tags": ["evans", "bibliography", "verify", "cangjie"],
-   "related": ["cangjie-part-theme-anchor", "cangjie-two-research-lines"],
+   "tags": [
+    "evans",
+    "bibliography",
+    "verify",
+    "cangjie"
+   ],
+   "related": [
+    "cangjie-part-theme-anchor",
+    "cangjie-yield-potential"
+   ],
    "r": "解析稿据合规说明指出：本书作者不是「罗伯特·埃文斯」，而是 L. T. 埃文斯——劳埃德·托马斯·埃文斯（Lloyd Thomas Evans，1927—2015），新西兰旺加努伊人……「罗伯特」之名，中译封面与著录皆无，属传抄致误（合规说明·一）。",
    "i": "名字错了，检索与引用全落空。",
    "a1": "解析稿明列正名、生卒与错名判断（合规说明）。",
    "a2": "做引注规范；做学术检索；做课程讲义；做论文写作。",
-   "e": ["核正名", "说错名来源", "不沿用", "判一句：这个名字有权威著录吗"],
+   "e": [
+    "核正名",
+    "说错名来源",
+    "不沿用",
+    "判一句：这个名字有权威著录吗"
+   ],
    "out": "正名＋错名来源＋不沿用声明。",
    "stop": "当姓名无争议时停止核名，直接引用。",
    "b": "★错名不沿用★。",
-   "discipline": ["R 段已标锚点。", "须核正名。", "须不沿用。"]
+   "discipline": [
+    "R 段已标锚点。",
+    "须核正名。",
+    "须不沿用。"
+   ]
   },
   {
    "name": "cangjie-domestication-as-trade",
@@ -46,17 +80,34 @@
    "one_line": "人给它播种，它交出产量与可预测性。",
    "desc": "当分析作物起源与驯化时使用：三步——把驯化理解为双向交换（人提供生境与选择压力，作物交出落粒性、休眠性等野生优势）、说明交换的代价是作物离开人即难存活、最后不把驯化读成单向的人为改造；判据是「双向交换一句＋代价一句＋戒单向一句」。不适用于野生种质资源保护的技术流程。英文触发：domestication as a bargain.",
    "chapter": "进化篇·从野生到栽培",
-   "tags": ["evans", "doctrine", "domestication", "cangjie"],
-   "related": ["cangjie-adaptation-as-process", "cangjie-yield-potential"],
+   "tags": [
+    "evans",
+    "doctrine",
+    "domestication",
+    "cangjie"
+   ],
+   "related": [
+    "cangjie-adaptation-as-process",
+    "cangjie-yield-potential"
+   ],
    "r": "解析稿据合规说明指出：本书判为思想原典（SY），其原创性在提出一个统摄性判断——作物是人替它选了适应性的植物，产量是这场选择的结果；加重方向取「交换」：驯化是一场交易，产量是这场交易的汇率（合规说明·八）。",
    "i": "交换的双方都让渡了东西，谁也没白拿。",
    "a1": "解析稿明列统摄性判断与「交换」加重方向（合规说明）。",
    "a2": "做作物起源课；做农业史讨论；做课程讲义；做论文写作。",
-   "e": ["说双向", "说代价", "戒单向", "判一句：这一性状是作物交出去的还是拿到的"],
+   "e": [
+    "说双向",
+    "说代价",
+    "戒单向",
+    "判一句：这一性状是作物交出去的还是拿到的"
+   ],
    "out": "双向交换＋代价说明＋单向警戒。",
    "stop": "当处理种质保护技术时停止此框架，改按技术流程。",
    "b": "★驯化非单向改造★。",
-   "discipline": ["R 段已标锚点。", "须说双向。", "须戒单向。"]
+   "discipline": [
+    "R 段已标锚点。",
+    "须说双向。",
+    "须戒单向。"
+   ]
   },
   {
    "name": "cangjie-yield-potential",
@@ -64,17 +115,34 @@
    "one_line": "把老品种和新品种放在同一条件下，才量得出育种抬了多少。",
    "desc": "当评估育种对产量的贡献时使用：三步——把不同年代的品种置于同一理想条件比较、据此量化产量潜力被抬高多少、最后不把田间产量差直接归给品种（还含管理与环境）；判据是「同条件比较一句＋潜力量化一句＋戒单因归因一句」。不适用于田间生产水平评估。英文触发：measuring yield potential by common-garden comparison.",
    "chapter": "产量篇·产量潜力",
-   "tags": ["evans", "method", "yield", "cangjie"],
-   "related": ["cangjie-domestication-as-trade", "cangjie-sink-strength"],
+   "tags": [
+    "evans",
+    "method",
+    "yield",
+    "cangjie"
+   ],
+   "related": [
+    "cangjie-domestication-as-trade",
+    "cangjie-sink-strength"
+   ],
    "r": "解析稿据作者学术传记指出：他在剑桥植物育种所与宾厄姆合作，把十九世纪八十年代的品种与二十世纪七十年代的品种放在同一理想条件下比产量，以此量化「产量潜力」如何被育种抬高（合规说明·二）。",
    "i": "同条件比较，是把「育种」从「管理」里分离出来的唯一办法。",
    "a1": "解析稿明列同条件比较的研究设计（合规说明）。",
    "a2": "做育种评估；做农学实验设计；做课程讲义；做论文写作。",
-   "e": ["设同条件", "量潜力", "戒单因归因", "判一句：这点差异是品种带来的还是管理带来的"],
+   "e": [
+    "设同条件",
+    "量潜力",
+    "戒单因归因",
+    "判一句：这点差异是品种带来的还是管理带来的"
+   ],
    "out": "同条件设计＋潜力量化＋单因归因警戒。",
    "stop": "当评估田间生产水平时停止潜力分析，改按生产系统。",
    "b": "★潜力≠田间实产★。",
-   "discipline": ["R 段已标锚点。", "须设同条件。", "须戒单因归因。"]
+   "discipline": [
+    "R 段已标锚点。",
+    "须设同条件。",
+    "须戒单因归因。"
+   ]
   },
   {
    "name": "cangjie-adaptation-as-process",
@@ -82,17 +150,34 @@
    "one_line": "Adaptation 一字之差，指向完全不同。",
    "desc": "当中译书名与原书术语存差时使用：三步——辨别 Adaptation（适应过程）与「适应性」（性状）之别、说明本文取「适应」一义、最后不把过程性概念当静态属性使用；判据是「术语之辨一句＋取舍一句＋戒静态化一句」。不适用于术语无歧义者。英文触发：adaptation is a process.",
    "chapter": "适应篇·术语之辨",
-   "tags": ["evans", "terminology", "concept", "cangjie"],
-   "related": ["cangjie-domestication-as-trade", "cangjie-part-theme-anchor"],
+   "tags": [
+    "evans",
+    "terminology",
+    "concept",
+    "cangjie"
+   ],
+   "related": [
+    "cangjie-domestication-as-trade",
+    "cangjie-part-theme-anchor"
+   ],
    "r": "解析稿据合规说明指出：注意中译书名作「适应性」，原书为 Adaptation——一字之差，指向不同：前者是性状，后者是过程；本文取「适应」一义（合规说明·三）。",
    "i": "把过程读成属性，就会问「它适应吗」而不是「它怎么适应上的」。",
    "a1": "解析稿明列术语之辨与取舍（合规说明）。",
    "a2": "做概念辨析；做作物学课；做课程讲义；做论文写作。",
-   "e": ["辨术语", "取一义", "戒静态化", "判一句：这里说的是过程还是属性"],
+   "e": [
+    "辨术语",
+    "取一义",
+    "戒静态化",
+    "判一句：这里说的是过程还是属性"
+   ],
    "out": "术语之辨＋取舍说明＋静态化警戒。",
    "stop": "当术语无歧义时停止此辨，直接使用。",
    "b": "★Adaptation 为过程★。",
-   "discipline": ["R 段已标锚点。", "须辨术语。", "须戒静态化。"]
+   "discipline": [
+    "R 段已标锚点。",
+    "须辨术语。",
+    "须戒静态化。"
+   ]
   },
   {
    "name": "cangjie-sink-strength",
@@ -100,17 +185,34 @@
    "one_line": "光合产物造得出来，还得有人接着。",
    "desc": "当分析产量限制因子时使用：三步——区分源（光合生产）与库（籽粒接纳与储存能力）、说明产量常被库强而非源强限制、最后不默认「多施肥多浇水就多打粮」；判据是「源库区分一句＋库限判断一句＋戒默认增投入一句」。不适用于源限制为主的体系。英文触发：sink strength as a yield limit.",
    "chapter": "产量篇·源库关系",
-   "tags": ["evans", "doctrine", "physiology", "cangjie"],
-   "related": ["cangjie-yield-potential", "cangjie-anchor-crop-evolution"],
+   "tags": [
+    "evans",
+    "doctrine",
+    "physiology",
+    "cangjie"
+   ],
+   "related": [
+    "cangjie-yield-potential",
+    "cangjie-anchor-crop-evolution"
+   ],
    "r": "解析稿据作者学术传记指出：他与玛丽·库克做麦穗库强实验，把「穗子能不能接住糖」单独拎出来（合规说明·二）。",
    "i": "造得多不等于收得多，中间隔着一个仓库。",
    "a1": "解析稿明列库强实验（合规说明）。",
    "a2": "做作物生理课；做产量分析；做课程讲义；做论文写作。",
-   "e": ["分源库", "判库限", "戒默认增投入", "判一句：这一季的瓶颈在源还是在库"],
+   "e": [
+    "分源库",
+    "判库限",
+    "戒默认增投入",
+    "判一句：这一季的瓶颈在源还是在库"
+   ],
    "out": "源库区分＋库限判断＋增投入警戒。",
    "stop": "当体系以源限制为主时停止库限判断，改按源限分析。",
    "b": "★库限不等于源足★。",
-   "discipline": ["R 段已标锚点。", "须分源库。", "须戒默认增投入。"]
+   "discipline": [
+    "R 段已标锚点。",
+    "须分源库。",
+    "须戒默认增投入。"
+   ]
   },
   {
    "name": "cangjie-anchor-crop-evolution",
@@ -118,17 +220,34 @@
    "one_line": "剑桥 1993；中国农大社 2005，330 页。",
    "desc": "当引用本册时使用：三步——标 Crop Evolution, Adaptation and Yield（Cambridge UP, 1993；1996 平装）、注明王志敏等译（中国农业大学出版社 2005 年 10 月，330 页）、以篇—主题定位；判据是「原题与年份一句＋中译著录一句＋篇主题一句」。不适用于页码精引。英文触发：cite Crop Evolution, Adaptation and Yield.",
    "chapter": "锚点制度",
-   "tags": ["evans", "citation", "anchor", "cangjie"],
-   "related": ["cangjie-part-theme-anchor", "cangjie-name-verification"],
+   "tags": [
+    "evans",
+    "citation",
+    "anchor",
+    "cangjie"
+   ],
+   "related": [
+    "cangjie-part-theme-anchor",
+    "cangjie-name-verification"
+   ],
    "r": "解析稿据合规说明指出：原书 Cambridge University Press，1993 年（精装 ISBN 0-521-22571-X），1996 年出平装本；中译《作物进化、适应性与产量》，王志敏等译，中国农业大学出版社 2005 年 10 月，330 页，定价 50 元，ISBN 978-7-81066-964-1，列「国家重大出版工程项目」（合规说明·三）。",
    "i": "原题加年份，再落篇与主题。",
    "a1": "解析稿明列原版与中译完整著录（合规说明）。",
    "a2": "做引注规范；做作物学课；做课程讲义；做论文写作。",
-   "e": ["报原题", "注中译", "用篇主题", "判一句：这条据哪一篇"],
+   "e": [
+    "报原题",
+    "注中译",
+    "用篇主题",
+    "判一句：这条据哪一篇"
+   ],
    "out": "原题＋年份＋中译＋篇主题锚。",
    "stop": "当需页码精引时停止篇锚，改核所据版本页。",
    "b": "★1993 剑桥版★。",
-   "discipline": ["R 段已标锚点。", "须报原题。", "须用篇主题。"]
+   "discipline": [
+    "R 段已标锚点。",
+    "须报原题。",
+    "须用篇主题。"
+   ]
   }
  ]
 }

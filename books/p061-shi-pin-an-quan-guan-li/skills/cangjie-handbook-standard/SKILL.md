@@ -5,7 +5,7 @@ description: |
 source_book: 亚斯敏·莫塔杰米（编）《食品安全管理》
 source_chapter: 合规说明·版本与性质
 tags: [motarjemi, genre, method, cangjie]
-related_skills: [cangjie-multi-author-boundary, cangjie-anchor-food-safety-mgmt]
+related_skills: [cangjie-scale-gap, cangjie-anchor-food-safety-mgmt]
 ---
 
 # 手册按手册的标准评
@@ -51,7 +51,7 @@ related_skills: [cangjie-multi-author-boundary, cangjie-anchor-food-safety-mgmt]
 
 ## 相关 Skills
 
-- `cangjie-multi-author-boundary`
+- `cangjie-scale-gap`
 - `cangjie-anchor-food-safety-mgmt`
 
 ## 审计信息
