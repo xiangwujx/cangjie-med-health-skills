@@ -33,9 +33,9 @@
 | 25 | 大卫·辛克莱《长寿》 | 已蒸馏 9 张 | `books/p025-chang-shou/` |
 | 26 | 威廉·哈维《心血运动论》 | 已蒸馏 8 张 | `books/p026-xin-xue-yun-dong-lun/` |
 | 27 | 威廉·奥斯勒《医学原则与实践》 | 已蒸馏 9 张 | `books/p027-yi-xue-yuan-ze-yu-shi-jian/` |
-| 28 | 安德烈亚斯·维萨里《人体构造》 | 待蒸馏 | `books/p028-ren-ti-gou-zao/` |
-| 29 | 巴塞尔·范德考克《身体从未忘记》 | 待蒸馏 | `books/p029-shen-ti-cong-wei-wang-ji/` |
-| 30 | 布拉福德·希尔《环境与疾病：关联还是因果？》 | 待蒸馏 | `books/p030-huan-jing-yu-ji-bing-guan/` |
+| 28 | 安德烈亚斯·维萨里《人体构造》 | 已蒸馏 8 张 | `books/p028-ren-ti-gou-zao/` |
+| 29 | 巴塞尔·范德考克《身体从未忘记》 | 已蒸馏 9 张 | `books/p029-shen-ti-cong-wei-wang-ji/` |
+| 30 | 布拉福德·希尔《环境与疾病：关联还是因果？》 | 已蒸馏 9 张 | `books/p030-huan-jing-yu-ji-bing-guan/` |
 | 31 | 布雷克本、艾波《端粒效应》 | 待蒸馏 | `books/p031-duan-li-xiao-ying/` |
 | 32 | 布鲁斯·麦克尤文《压力的大脑》 | 待蒸馏 | `books/p032-ya-li-de-da-nao/` |
 | 33 | 希波克拉底《希波克拉底文集》 | 待蒸馏 | `books/p033-xi-bo-ke-la-di-wen-ji/` |
