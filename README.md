@@ -24,9 +24,9 @@
 | 16 | 《黄帝内经》 | 已蒸馏 10 张 | `books/p016-huang-di-nei-jing/` |
 | 17 | 世界卫生组织《身体活动与久坐行为指南》 | 已蒸馏 10 张 | `books/p017-shen-ti-huo-dong-yu-jiu-zuo/` |
 | 18 | 中村丁次《临床营养学家中村丁次解读日本营养》 | 已蒸馏 9 张 | `books/p018-lin-chuang-ying-yang-xue/` |
-| 19 | 丹尼尔·利伯曼《运动的身体》 | 待蒸馏 | `books/p019-yun-dong-de-shen-ti/` |
-| 20 | 丹尼斯·伯基特《纤维假说》 | 待蒸馏 | `books/p020-xian-wei-jia-shuo/` |
-| 21 | 克洛德·贝尔纳《实验医学研究导论》 | 待蒸馏 | `books/p021-shi-yan-yi-xue-yan-jiu-dao/` |
+| 19 | 丹尼尔·利伯曼《运动的身体》 | 已蒸馏 9 张 | `books/p019-yun-dong-de-shen-ti/` |
+| 20 | 丹尼斯·伯基特《纤维假说》 | 已蒸馏 9 张 | `books/p020-xian-wei-jia-shuo/` |
+| 21 | 克洛德·贝尔纳《实验医学研究导论》 | 已蒸馏 9 张 | `books/p021-shi-yan-yi-xue-yan-jiu-dao/` |
 | 22 | 凯西·米恩斯《好能量》 | 待蒸馏 | `books/p022-hao-neng-liang/` |
 | 23 | 刘易斯·托马斯《最年轻的科学》 | 待蒸馏 | `books/p023-zui-nian-qing-de-ke-xue/` |
 | 24 | 加里·陶布斯《好卡路里，坏卡路里》 | 待蒸馏 | `books/p024-hao-ka-lu-li-huai-ka-lu-li/` |
