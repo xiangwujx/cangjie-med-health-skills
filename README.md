@@ -62,9 +62,9 @@
 | 54 | 迈克尔·马尔莫《地位决定你的健康》 | 已蒸馏 8 张 | `books/p054-di-wei-jue-ding-ni-de-jian/` |
 | 55 | 镰田实《长寿饮食术》 | 已蒸馏 10 张 | `books/p055-chang-shou-yin-shi-shu/` |
 | 56 | 阿图·葛文德《并发症》 | 已蒸馏 11 张 | `books/p056-bing-fa-zheng/` |
-| 57 | 阿图·葛文德《最好的告别》 | 待蒸馏 | `books/p057-zui-hao-de-gao-bie/` |
-| 58 | 马修·沃克《我们为什么要睡觉》 | 待蒸馏 | `books/p058-wo-men-wei-shen-me-yao-shui/` |
-| 59 | 鲁道夫·魏尔啸《细胞病理学》 | 待蒸馏 | `books/p059-xi-bao-bing-li-xue/` |
+| 57 | 阿图·葛文德《最好的告别》 | 已蒸馏 10 张 | `books/p057-zui-hao-de-gao-bie/` |
+| 58 | 马修·沃克《我们为什么要睡觉》 | 已蒸馏 10 张 | `books/p058-wo-men-wei-shen-me-yao-shui/` |
+| 59 | 鲁道夫·魏尔啸《细胞病理学》 | 已蒸馏 8 张 | `books/p059-xi-bao-bing-li-xue/` |
 
 共 59 本。底本为 `E:\吴翔\书籍\哲学书\名著简牍\生命健康与医学\` 下的解析稿（.md 优先，同名 .md/.docx 取 .md）。
 
