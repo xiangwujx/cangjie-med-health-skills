@@ -57,9 +57,9 @@
 | 49 | 罗斯曼等《现代流行病学》 | 已蒸馏 10 张 | `books/p049-xian-dai-liu-xing-bing-xue/` |
 | 50 | 范·图勒肯《超加工人群》 | 已蒸馏 11 张 | `books/p050-chao-jia-gong-ren-qun/` |
 | 51 | 迈克尔·格雷格《救命！逆转和预防致命疾病的科学饮食》 | 待蒸馏 | `books/p051-jiu-ming-ni-zhuan-he-yu/` |
-| 52 | 迈克尔·波伦《杂食者的两难》 | 待蒸馏 | `books/p052-za-shi-zhe-de-liang-nan/` |
-| 53 | 迈克尔·马尔莫《健康鸿沟》 | 待蒸馏 | `books/p053-jian-kang-hong-gou/` |
-| 54 | 迈克尔·马尔莫《地位决定你的健康》 | 待蒸馏 | `books/p054-di-wei-jue-ding-ni-de-jian/` |
+| 52 | 迈克尔·波伦《杂食者的两难》 | 已蒸馏 10 张 | `books/p052-za-shi-zhe-de-liang-nan/` |
+| 53 | 迈克尔·马尔莫《健康鸿沟》 | 已蒸馏 8 张 | `books/p053-jian-kang-hong-gou/` |
+| 54 | 迈克尔·马尔莫《地位决定你的健康》 | 已蒸馏 8 张 | `books/p054-di-wei-jue-ding-ni-de-jian/` |
 | 55 | 镰田实《长寿饮食术》 | 待蒸馏 | `books/p055-chang-shou-yin-shi-shu/` |
 | 56 | 阿图·葛文德《并发症》 | 待蒸馏 | `books/p056-bing-fa-zheng/` |
 | 57 | 阿图·葛文德《最好的告别》 | 待蒸馏 | `books/p057-zui-hao-de-gao-bie/` |
