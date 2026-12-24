@@ -36,8 +36,8 @@
 | 28 | 安德烈亚斯·维萨里《人体构造》 | 已蒸馏 8 张 | `books/p028-ren-ti-gou-zao/` |
 | 29 | 巴塞尔·范德考克《身体从未忘记》 | 已蒸馏 9 张 | `books/p029-shen-ti-cong-wei-wang-ji/` |
 | 30 | 布拉福德·希尔《环境与疾病：关联还是因果？》 | 已蒸馏 9 张 | `books/p030-huan-jing-yu-ji-bing-guan/` |
-| 31 | 布雷克本、艾波《端粒效应》 | 待蒸馏 | `books/p031-duan-li-xiao-ying/` |
-| 32 | 布鲁斯·麦克尤文《压力的大脑》 | 待蒸馏 | `books/p032-ya-li-de-da-nao/` |
+| 31 | 布雷克本、艾波《端粒效应》 | 已蒸馏 8 张 | `books/p031-duan-li-xiao-ying/` |
+| 32 | 布鲁斯·麦克尤文《压力的大脑》 | 已蒸馏 9 张 | `books/p032-ya-li-de-da-nao/` |
 | 33 | 希波克拉底《希波克拉底文集》 | 待蒸馏 | `books/p033-xi-bo-ke-la-di-wen-ji/` |
 | 34 | 彼得·阿提亚《超越》 | 待蒸馏 | `books/p034-chao-yue/` |
 | 35 | 悉达多·穆克吉《医学的悖论》 | 待蒸馏 | `books/p035-yi-xue-de-bei-lun/` |
