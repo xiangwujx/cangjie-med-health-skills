@@ -39,9 +39,9 @@
 | 31 | 布雷克本、艾波《端粒效应》 | 已蒸馏 8 张 | `books/p031-duan-li-xiao-ying/` |
 | 32 | 布鲁斯·麦克尤文《压力的大脑》 | 已蒸馏 9 张 | `books/p032-ya-li-de-da-nao/` |
 | 33 | 希波克拉底《希波克拉底文集》 | 已蒸馏 8 张 | `books/p033-xi-bo-ke-la-di-wen-ji/` |
-| 34 | 彼得·阿提亚《超越》 | 待蒸馏 | `books/p034-chao-yue/` |
-| 35 | 悉达多·穆克吉《医学的悖论》 | 待蒸馏 | `books/p035-yi-xue-de-bei-lun/` |
-| 36 | 悉达多·穆克吉《癌症传》 | 待蒸馏 | `books/p036-ai-zheng-chuan/` |
+| 34 | 彼得·阿提亚《超越》 | 已蒸馏 10 张 | `books/p034-chao-yue/` |
+| 35 | 悉达多·穆克吉《医学的悖论》 | 已蒸馏 8 张 | `books/p035-yi-xue-de-bei-lun/` |
+| 36 | 悉达多·穆克吉《癌症传》 | 已蒸馏 8 张 | `books/p036-ai-zheng-chuan/` |
 | 37 | 戴维·路德维格《总是饿？》 | 待蒸馏 | `books/p037-zong-shi-e/` |
 | 38 | 斯蒂芬·佩内里等《身体重置》 | 待蒸馏 | `books/p038-shen-ti-zhong-zhi/` |
 | 39 | 杰西·安佐斯佩《控糖革命》 | 待蒸馏 | `books/p039-kong-tang-ge-ming/` |
