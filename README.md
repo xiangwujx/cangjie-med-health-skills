@@ -27,9 +27,9 @@
 | 19 | 丹尼尔·利伯曼《运动的身体》 | 已蒸馏 9 张 | `books/p019-yun-dong-de-shen-ti/` |
 | 20 | 丹尼斯·伯基特《纤维假说》 | 已蒸馏 9 张 | `books/p020-xian-wei-jia-shuo/` |
 | 21 | 克洛德·贝尔纳《实验医学研究导论》 | 已蒸馏 9 张 | `books/p021-shi-yan-yi-xue-yan-jiu-dao/` |
-| 22 | 凯西·米恩斯《好能量》 | 待蒸馏 | `books/p022-hao-neng-liang/` |
-| 23 | 刘易斯·托马斯《最年轻的科学》 | 待蒸馏 | `books/p023-zui-nian-qing-de-ke-xue/` |
-| 24 | 加里·陶布斯《好卡路里，坏卡路里》 | 待蒸馏 | `books/p024-hao-ka-lu-li-huai-ka-lu-li/` |
+| 22 | 凯西·米恩斯《好能量》 | 已蒸馏 9 张 | `books/p022-hao-neng-liang/` |
+| 23 | 刘易斯·托马斯《最年轻的科学》 | 已蒸馏 9 张 | `books/p023-zui-nian-qing-de-ke-xue/` |
+| 24 | 加里·陶布斯《好卡路里，坏卡路里》 | 已蒸馏 10 张 | `books/p024-hao-ka-lu-li-huai-ka-lu-li/` |
 | 25 | 大卫·辛克莱《长寿》 | 待蒸馏 | `books/p025-chang-shou/` |
 | 26 | 威廉·哈维《心血运动论》 | 待蒸馏 | `books/p026-xin-xue-yun-dong-lun/` |
 | 27 | 威廉·奥斯勒《医学原则与实践》 | 待蒸馏 | `books/p027-yi-xue-yuan-ze-yu-shi-jian/` |
