@@ -83,9 +83,9 @@
 | 60 | L.T.埃文斯《作物进化、适应性与产量》 | 已蒸馏 7 张 | `books/p060-zuo-wu-jin-hua-shi-ying-xing-yu-chan-liang/` |
 | 61 | 亚斯敏·莫塔杰米（编）《食品安全管理》 | 已蒸馏 7 张 | `books/p061-shi-pin-an-quan-guan-li/` |
 | 62 | 哈罗德·麦吉《食物与厨艺：厨房里的科学与文化》 | 已蒸馏 7 张 | `books/p062-shi-wu-yu-chu-yi-chu-fang-li-de-ke-xue-yu-wen-hua/` |
-| 63 | 威廉·弗雷泽、丹尼斯·韦斯特霍夫《食品微生物学》 | 待蒸馏 | `books/p063-shi-pin-wei-sheng-wu-xue/` |
-| 64 | 尼尔·布雷迪、雷·韦尔《土壤的性质与管理》 | 待蒸馏 | `books/p064-tu-rang-de-xing-zhi-yu-guan-li/` |
-| 65 | 徐光启《农政全书》 | 待蒸馏 | `books/p065-nong-zheng-quan-shu/` |
+| 63 | 威廉·弗雷泽、丹尼斯·韦斯特霍夫《食品微生物学》 | 已蒸馏 7 张 | `books/p063-shi-pin-wei-sheng-wu-xue/` |
+| 64 | 尼尔·布雷迪、雷·韦尔《土壤的性质与管理》 | 已蒸馏 8 张 | `books/p064-tu-rang-de-xing-zhi-yu-guan-li/` |
+| 65 | 徐光启《农政全书》 | 已蒸馏 7 张 | `books/p065-nong-zheng-quan-shu/` |
 | 66 | 斯蒂芬·格利斯曼《农业生态学：可持续食物系统的生态学》 | 待蒸馏 | `books/p066-nong-ye-sheng-tai-xue-ke-chi-xu-shi-wu-xi-tong-de-sheng-tai-xue/` |
 | 67 | 朱尔斯·普雷蒂《农业生态学：可持续农业与食物系统》 | 待蒸馏 | `books/p067-nong-ye-sheng-tai-xue-ke-chi-xu-nong-ye-yu-shi-wu-xi-tong/` |
 | 68 | 林肯·泰兹等《植物生理学与发育生物学》 | 待蒸馏 | `books/p068-zhi-wu-sheng-li-xue-yu-fa-yu-sheng-wu-xue/` |
