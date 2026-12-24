@@ -48,8 +48,8 @@
 | 40 | 沃尔特·威利特《吃、喝与健康》 | 已蒸馏 9 张 | `books/p040-chi-he-yu-jian-kang/` |
 | 41 | 沃尔特·隆哥《长寿饮食》 | 已蒸馏 8 张 | `books/p041-chang-shou-yin-shi/` |
 | 42 | 沙希尔·里兹克、玛吉·芬克《命在蛋白质》 | 已蒸馏 8 张 | `books/p042-ming-zai-dan-bai-zhi/` |
-| 43 | 牧田善二《饮食术1、2：实践宝典》 | 待蒸馏 | `books/p043-yin-shi-shu-1-2-shi-jian/` |
-| 44 | 石黑成治《少食生活》 | 待蒸馏 | `books/p044-shao-shi-sheng-huo/` |
+| 43 | 牧田善二《饮食术1、2：实践宝典》 | 已蒸馏 8 张 | `books/p043-yin-shi-shu-1-2-shi-jian/` |
+| 44 | 石黑成治《少食生活》 | 已蒸馏 9 张 | `books/p044-shao-shi-sheng-huo/` |
 | 45 | 米格尔·埃尔南、詹姆斯·罗宾斯《因果推断：What If》 | 待蒸馏 | `books/p045-yin-guo-tui-duan-what-if/` |
 | 46 | 约翰·斯诺《论霍乱的传播方式》 | 待蒸馏 | `books/p046-lun-huo-luan-de-chuan-bo/` |
 | 47 | 约翰·瑞迪《运动改造大脑》 | 待蒸馏 | `books/p047-yun-dong-gai-zao-da-nao/` |
