@@ -86,13 +86,13 @@
 | 63 | 威廉·弗雷泽、丹尼斯·韦斯特霍夫《食品微生物学》 | 已蒸馏 7 张 | `books/p063-shi-pin-wei-sheng-wu-xue/` |
 | 64 | 尼尔·布雷迪、雷·韦尔《土壤的性质与管理》 | 已蒸馏 8 张 | `books/p064-tu-rang-de-xing-zhi-yu-guan-li/` |
 | 65 | 徐光启《农政全书》 | 已蒸馏 7 张 | `books/p065-nong-zheng-quan-shu/` |
-| 66 | 斯蒂芬·格利斯曼《农业生态学：可持续食物系统的生态学》 | 待蒸馏 | `books/p066-nong-ye-sheng-tai-xue-ke-chi-xu-shi-wu-xi-tong-de-sheng-tai-xue/` |
-| 67 | 朱尔斯·普雷蒂《农业生态学：可持续农业与食物系统》 | 待蒸馏 | `books/p067-nong-ye-sheng-tai-xue-ke-chi-xu-nong-ye-yu-shi-wu-xi-tong/` |
-| 68 | 林肯·泰兹等《植物生理学与发育生物学》 | 待蒸馏 | `books/p068-zhi-wu-sheng-li-xue-yu-fa-yu-sheng-wu-xue/` |
-| 69 | 瓦茨拉夫·斯米尔《喂养世界：二十一世纪的挑战》 | 待蒸馏 | `books/p069-wei-yang-shi-jie-er-shi-yi-shi-ji-de-tiao-zhan/` |
-| 70 | 诺曼·波特、约瑟夫·霍奇基斯《食品科学》 | 待蒸馏 | `books/p070-shi-pin-ke-xue/` |
-| 71 | 贾思勰《齐民要术》 | 待蒸馏 | `books/p071-qi-min-yao-shu/` |
-| 72 | 达莫达兰、帕金《芬尼玛食品化学》 | 待蒸馏 | `books/p072-fen-ni-ma-shi-pin-hua-xue/` |
+| 66 | 斯蒂芬·格利斯曼《农业生态学：可持续食物系统的生态学》 | 已蒸馏 7 张 | `books/p066-nong-ye-sheng-tai-xue-ke-chi-xu-shi-wu-xi-tong-de-sheng-tai-xue/` |
+| 67 | 朱尔斯·普雷蒂《农业生态学：可持续农业与食物系统》 | 已蒸馏 7 张 | `books/p067-nong-ye-sheng-tai-xue-ke-chi-xu-nong-ye-yu-shi-wu-xi-tong/` |
+| 68 | 林肯·泰兹等《植物生理学与发育生物学》 | 已蒸馏 7 张 | `books/p068-zhi-wu-sheng-li-xue-yu-fa-yu-sheng-wu-xue/` |
+| 69 | 瓦茨拉夫·斯米尔《喂养世界：二十一世纪的挑战》 | 已蒸馏 7 张 | `books/p069-wei-yang-shi-jie-er-shi-yi-shi-ji-de-tiao-zhan/` |
+| 70 | 诺曼·波特、约瑟夫·霍奇基斯《食品科学》 | 已蒸馏 7 张 | `books/p070-shi-pin-ke-xue/` |
+| 71 | 贾思勰《齐民要术》 | 已蒸馏 7 张 | `books/p071-qi-min-yao-shu/` |
+| 72 | 达莫达兰、帕金《芬尼玛食品化学》 | 已蒸馏 7 张 | `books/p072-fen-ni-ma-shi-pin-hua-xue/` |
 | 73 | 霍斯特·马希纳《高等植物的矿质营养》 | 待蒸馏 | `books/p073-gao-deng-zhi-wu-de-kuang-zhi-ying-yang/` |
 | 74 | 马里昂·内斯特尔《食品政治学：食品工业如何影响营养与健康》 | 待蒸馏 | `books/p074-shi-pin-zheng-zhi-xue-shi-pin-gong-ye-ru-he-ying-xiang-ying-yang-yu-jian-kang/` |
 | 75 | 鲍勃·布坎南等《植物生物化学与分子生物学》 | 待蒸馏 | `books/p075-zhi-wu-sheng-wu-hua-xue-yu-fen-zi-sheng-wu-xue/` |
