@@ -6,9 +6,9 @@
 
 | # | 书目 | 状态 | 目录 |
 |---|---|---|---|
-| 1 | AASM《成人失眠CBT-I指南》 | 待蒸馏 | `books/p001-cheng-ren-shi-mian-cbt-i/` |
-| 2 | ACSM《运动测试与处方指南》 | 待蒸馏 | `books/p002-yun-dong-ce-shi-yu-chu-fang/` |
-| 3 | EAT-Lancet《2019报告》 | 待蒸馏 | `books/p003-2019-bao-gao/` |
+| 1 | AASM《成人失眠CBT-I指南》 | 已蒸馏 12 张 | `books/p001-cheng-ren-shi-mian-cbt-i/` |
+| 2 | ACSM《运动测试与处方指南》 | 已蒸馏 10 张 | `books/p002-yun-dong-ce-shi-yu-chu-fang/` |
+| 3 | EAT-Lancet《2019报告》 | 已蒸馏 10 张 | `books/p003-2019-bao-gao/` |
 | 4 | Ekirch《往昔之夜》 | 待蒸馏 | `books/p004-wang-xi-zhi-ye/` |
 | 5 | H. Gilbert Welch《过度诊断》 | 待蒸馏 | `books/p005-guo-du-zhen-duan/` |
 | 6 | I-Min Lee 主编《身体活动流行病学》 | 待蒸馏 | `books/p006-shen-ti-huo-dong-liu-xing/` |
