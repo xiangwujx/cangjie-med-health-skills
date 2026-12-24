@@ -30,9 +30,9 @@
 | 22 | 凯西·米恩斯《好能量》 | 已蒸馏 9 张 | `books/p022-hao-neng-liang/` |
 | 23 | 刘易斯·托马斯《最年轻的科学》 | 已蒸馏 9 张 | `books/p023-zui-nian-qing-de-ke-xue/` |
 | 24 | 加里·陶布斯《好卡路里，坏卡路里》 | 已蒸馏 10 张 | `books/p024-hao-ka-lu-li-huai-ka-lu-li/` |
-| 25 | 大卫·辛克莱《长寿》 | 待蒸馏 | `books/p025-chang-shou/` |
-| 26 | 威廉·哈维《心血运动论》 | 待蒸馏 | `books/p026-xin-xue-yun-dong-lun/` |
-| 27 | 威廉·奥斯勒《医学原则与实践》 | 待蒸馏 | `books/p027-yi-xue-yuan-ze-yu-shi-jian/` |
+| 25 | 大卫·辛克莱《长寿》 | 已蒸馏 9 张 | `books/p025-chang-shou/` |
+| 26 | 威廉·哈维《心血运动论》 | 已蒸馏 8 张 | `books/p026-xin-xue-yun-dong-lun/` |
+| 27 | 威廉·奥斯勒《医学原则与实践》 | 已蒸馏 9 张 | `books/p027-yi-xue-yuan-ze-yu-shi-jian/` |
 | 28 | 安德烈亚斯·维萨里《人体构造》 | 待蒸馏 | `books/p028-ren-ti-gou-zao/` |
 | 29 | 巴塞尔·范德考克《身体从未忘记》 | 待蒸馏 | `books/p029-shen-ti-cong-wei-wang-ji/` |
 | 30 | 布拉福德·希尔《环境与疾病：关联还是因果？》 | 待蒸馏 | `books/p030-huan-jing-yu-ji-bing-guan/` |
