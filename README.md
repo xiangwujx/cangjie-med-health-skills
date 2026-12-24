@@ -54,8 +54,8 @@
 | 46 | 约翰·斯诺《论霍乱的传播方式》 | 已蒸馏 8 张 | `books/p046-lun-huo-luan-de-chuan-bo/` |
 | 47 | 约翰·瑞迪《运动改造大脑》 | 已蒸馏 9 张 | `books/p047-yun-dong-gai-zao-da-nao/` |
 | 48 | 罗伯特·萨波斯基《为什么斑马不得胃溃疡》 | 已蒸馏 8 张 | `books/p048-wei-shen-me-ban-ma-bu-de/` |
-| 49 | 罗斯曼等《现代流行病学》 | 待蒸馏 | `books/p049-xian-dai-liu-xing-bing-xue/` |
-| 50 | 范·图勒肯《超加工人群》 | 待蒸馏 | `books/p050-chao-jia-gong-ren-qun/` |
+| 49 | 罗斯曼等《现代流行病学》 | 已蒸馏 10 张 | `books/p049-xian-dai-liu-xing-bing-xue/` |
+| 50 | 范·图勒肯《超加工人群》 | 已蒸馏 11 张 | `books/p050-chao-jia-gong-ren-qun/` |
 | 51 | 迈克尔·格雷格《救命！逆转和预防致命疾病的科学饮食》 | 待蒸馏 | `books/p051-jiu-ming-ni-zhuan-he-yu/` |
 | 52 | 迈克尔·波伦《杂食者的两难》 | 待蒸馏 | `books/p052-za-shi-zhe-de-liang-nan/` |
 | 53 | 迈克尔·马尔莫《健康鸿沟》 | 待蒸馏 | `books/p053-jian-kang-hong-gou/` |
