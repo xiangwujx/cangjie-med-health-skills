@@ -1,0 +1,75 @@
+# 仓颉生命健康与医学 Skill 库
+
+本仓库按「一册一书」组织：每本书一个 `books/` 目录，内含若干 `skills/<slug>/SKILL.md` 可执行方法论卡，另附书目框架、文本边界与索引。
+
+## 规模总表
+
+| # | 书目 | 状态 | 目录 |
+|---|---|---|---|
+| 1 | AASM《成人失眠CBT-I指南》 | 待蒸馏 | `books/p001-cheng-ren-shi-mian-cbt-i/` |
+| 2 | ACSM《运动测试与处方指南》 | 待蒸馏 | `books/p002-yun-dong-ce-shi-yu-chu-fang/` |
+| 3 | EAT-Lancet《2019报告》 | 待蒸馏 | `books/p003-2019-bao-gao/` |
+| 4 | Ekirch《往昔之夜》 | 待蒸馏 | `books/p004-wang-xi-zhi-ye/` |
+| 5 | H. Gilbert Welch《过度诊断》 | 待蒸馏 | `books/p005-guo-du-zhen-duan/` |
+| 6 | I-Min Lee 主编《身体活动流行病学》 | 待蒸馏 | `books/p006-shen-ti-huo-dong-liu-xing/` |
+| 7 | López-Otín《衰老的标志》 | 待蒸馏 | `books/p007-shuai-lao-de-biao-zhi/` |
+| 8 | López-Otín《衰老的标志（2023更新版）》 | 待蒸馏 | `books/p008-shuai-lao-de-biao-zhi-2023/` |
+| 9 | Pontzer《燃烧》 | 待蒸馏 | `books/p009-ran-shao/` |
+| 10 | Selye《应激》 | 待蒸馏 | `books/p010-ying-ji/` |
+| 11 | T·柯林·坎贝尔《救命饮食：中国健康调查报告》 | 待蒸馏 | `books/p011-jiu-ming-yin-shi-zhong-guo/` |
+| 12 | Veronese 2018《膳食纤维与健康结局》 | 待蒸馏 | `books/p012-shan-shi-xian-wei-yu-jian/` |
+| 13 | WHO《用一代人时间弥合差距》 | 待蒸馏 | `books/p013-yong-yi-dai-ren-shi-jian-mi/` |
+| 14 | de Grey《终结衰老》 | 待蒸馏 | `books/p014-zhong-jie-shuai-lao/` |
+| 15 | 《中国居民膳食指南（2022）》 | 待蒸馏 | `books/p015-zhong-guo-ju-min-shan-shi/` |
+| 16 | 《黄帝内经》 | 待蒸馏 | `books/p016-huang-di-nei-jing/` |
+| 17 | 世界卫生组织《身体活动与久坐行为指南》 | 待蒸馏 | `books/p017-shen-ti-huo-dong-yu-jiu-zuo/` |
+| 18 | 中村丁次《临床营养学家中村丁次解读日本营养》 | 待蒸馏 | `books/p018-lin-chuang-ying-yang-xue/` |
+| 19 | 丹尼尔·利伯曼《运动的身体》 | 待蒸馏 | `books/p019-yun-dong-de-shen-ti/` |
+| 20 | 丹尼斯·伯基特《纤维假说》 | 待蒸馏 | `books/p020-xian-wei-jia-shuo/` |
+| 21 | 克洛德·贝尔纳《实验医学研究导论》 | 待蒸馏 | `books/p021-shi-yan-yi-xue-yan-jiu-dao/` |
+| 22 | 凯西·米恩斯《好能量》 | 待蒸馏 | `books/p022-hao-neng-liang/` |
+| 23 | 刘易斯·托马斯《最年轻的科学》 | 待蒸馏 | `books/p023-zui-nian-qing-de-ke-xue/` |
+| 24 | 加里·陶布斯《好卡路里，坏卡路里》 | 待蒸馏 | `books/p024-hao-ka-lu-li-huai-ka-lu-li/` |
+| 25 | 大卫·辛克莱《长寿》 | 待蒸馏 | `books/p025-chang-shou/` |
+| 26 | 威廉·哈维《心血运动论》 | 待蒸馏 | `books/p026-xin-xue-yun-dong-lun/` |
+| 27 | 威廉·奥斯勒《医学原则与实践》 | 待蒸馏 | `books/p027-yi-xue-yuan-ze-yu-shi-jian/` |
+| 28 | 安德烈亚斯·维萨里《人体构造》 | 待蒸馏 | `books/p028-ren-ti-gou-zao/` |
+| 29 | 巴塞尔·范德考克《身体从未忘记》 | 待蒸馏 | `books/p029-shen-ti-cong-wei-wang-ji/` |
+| 30 | 布拉福德·希尔《环境与疾病：关联还是因果？》 | 待蒸馏 | `books/p030-huan-jing-yu-ji-bing-guan/` |
+| 31 | 布雷克本、艾波《端粒效应》 | 待蒸馏 | `books/p031-duan-li-xiao-ying/` |
+| 32 | 布鲁斯·麦克尤文《压力的大脑》 | 待蒸馏 | `books/p032-ya-li-de-da-nao/` |
+| 33 | 希波克拉底《希波克拉底文集》 | 待蒸馏 | `books/p033-xi-bo-ke-la-di-wen-ji/` |
+| 34 | 彼得·阿提亚《超越》 | 待蒸馏 | `books/p034-chao-yue/` |
+| 35 | 悉达多·穆克吉《医学的悖论》 | 待蒸馏 | `books/p035-yi-xue-de-bei-lun/` |
+| 36 | 悉达多·穆克吉《癌症传》 | 待蒸馏 | `books/p036-ai-zheng-chuan/` |
+| 37 | 戴维·路德维格《总是饿？》 | 待蒸馏 | `books/p037-zong-shi-e/` |
+| 38 | 斯蒂芬·佩内里等《身体重置》 | 待蒸馏 | `books/p038-shen-ti-zhong-zhi/` |
+| 39 | 杰西·安佐斯佩《控糖革命》 | 待蒸馏 | `books/p039-kong-tang-ge-ming/` |
+| 40 | 沃尔特·威利特《吃、喝与健康》 | 待蒸馏 | `books/p040-chi-he-yu-jian-kang/` |
+| 41 | 沃尔特·隆哥《长寿饮食》 | 待蒸馏 | `books/p041-chang-shou-yin-shi/` |
+| 42 | 沙希尔·里兹克、玛吉·芬克《命在蛋白质》 | 待蒸馏 | `books/p042-ming-zai-dan-bai-zhi/` |
+| 43 | 牧田善二《饮食术1、2：实践宝典》 | 待蒸馏 | `books/p043-yin-shi-shu-1-2-shi-jian/` |
+| 44 | 石黑成治《少食生活》 | 待蒸馏 | `books/p044-shao-shi-sheng-huo/` |
+| 45 | 米格尔·埃尔南、詹姆斯·罗宾斯《因果推断：What If》 | 待蒸馏 | `books/p045-yin-guo-tui-duan-what-if/` |
+| 46 | 约翰·斯诺《论霍乱的传播方式》 | 待蒸馏 | `books/p046-lun-huo-luan-de-chuan-bo/` |
+| 47 | 约翰·瑞迪《运动改造大脑》 | 待蒸馏 | `books/p047-yun-dong-gai-zao-da-nao/` |
+| 48 | 罗伯特·萨波斯基《为什么斑马不得胃溃疡》 | 待蒸馏 | `books/p048-wei-shen-me-ban-ma-bu-de/` |
+| 49 | 罗斯曼等《现代流行病学》 | 待蒸馏 | `books/p049-xian-dai-liu-xing-bing-xue/` |
+| 50 | 范·图勒肯《超加工人群》 | 待蒸馏 | `books/p050-chao-jia-gong-ren-qun/` |
+| 51 | 迈克尔·格雷格《救命！逆转和预防致命疾病的科学饮食》 | 待蒸馏 | `books/p051-jiu-ming-ni-zhuan-he-yu/` |
+| 52 | 迈克尔·波伦《杂食者的两难》 | 待蒸馏 | `books/p052-za-shi-zhe-de-liang-nan/` |
+| 53 | 迈克尔·马尔莫《健康鸿沟》 | 待蒸馏 | `books/p053-jian-kang-hong-gou/` |
+| 54 | 迈克尔·马尔莫《地位决定你的健康》 | 待蒸馏 | `books/p054-di-wei-jue-ding-ni-de-jian/` |
+| 55 | 镰田实《长寿饮食术》 | 待蒸馏 | `books/p055-chang-shou-yin-shi-shu/` |
+| 56 | 阿图·葛文德《并发症》 | 待蒸馏 | `books/p056-bing-fa-zheng/` |
+| 57 | 阿图·葛文德《最好的告别》 | 待蒸馏 | `books/p057-zui-hao-de-gao-bie/` |
+| 58 | 马修·沃克《我们为什么要睡觉》 | 待蒸馏 | `books/p058-wo-men-wei-shen-me-yao-shui/` |
+| 59 | 鲁道夫·魏尔啸《细胞病理学》 | 待蒸馏 | `books/p059-xi-bao-bing-li-xue/` |
+
+共 59 本。底本为 `E:\吴翔\书籍\哲学书\名著简牍\生命健康与医学\` 下的解析稿（.md 优先，同名 .md/.docx 取 .md）。
+
+## 使用说明
+
+- 卡片遵循统一结构：`R`（原著锚点与转述）/`I`（方法论骨架）/`A1`（原著中的应用）/`A2`（触发场景）/`E`（可执行步骤）/`B`（边界），并附 `related_skills` 与审计信息。
+- 原著解释与当代操作化严格分开：R 段为解析稿的中文转述，不是逐字引文；当代社会调查、政策评估与田野实务的应用须另行标注为迁移。
+- 每册索引见该册 `SKILL-INDEX.md`；总索引见 [SKILL-INDEX.md](SKILL-INDEX.md)。
