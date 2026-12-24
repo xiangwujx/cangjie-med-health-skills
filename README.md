@@ -93,6 +93,6 @@
 | 70 | 诺曼·波特、约瑟夫·霍奇基斯《食品科学》 | 已蒸馏 7 张 | `books/p070-shi-pin-ke-xue/` |
 | 71 | 贾思勰《齐民要术》 | 已蒸馏 7 张 | `books/p071-qi-min-yao-shu/` |
 | 72 | 达莫达兰、帕金《芬尼玛食品化学》 | 已蒸馏 7 张 | `books/p072-fen-ni-ma-shi-pin-hua-xue/` |
-| 73 | 霍斯特·马希纳《高等植物的矿质营养》 | 待蒸馏 | `books/p073-gao-deng-zhi-wu-de-kuang-zhi-ying-yang/` |
-| 74 | 马里昂·内斯特尔《食品政治学：食品工业如何影响营养与健康》 | 待蒸馏 | `books/p074-shi-pin-zheng-zhi-xue-shi-pin-gong-ye-ru-he-ying-xiang-ying-yang-yu-jian-kang/` |
-| 75 | 鲍勃·布坎南等《植物生物化学与分子生物学》 | 待蒸馏 | `books/p075-zhi-wu-sheng-wu-hua-xue-yu-fen-zi-sheng-wu-xue/` |
+| 73 | 霍斯特·马希纳《高等植物的矿质营养》 | 已蒸馏 7 张 | `books/p073-gao-deng-zhi-wu-de-kuang-zhi-ying-yang/` |
+| 74 | 马里昂·内斯特尔《食品政治学：食品工业如何影响营养与健康》 | 已蒸馏 7 张 | `books/p074-shi-pin-zheng-zhi-xue-shi-pin-gong-ye-ru-he-ying-xiang-ying-yang-yu-jian-kang/` |
+| 75 | 鲍勃·布坎南、威廉·格鲁伊森、罗素·琼斯（编）《植物生物化学与分子生物学》 | 已蒸馏 9 张 | `books/p075-zhi-wu-sheng-hua-xue-yu-fen-zi-sheng-wu-xue/` |

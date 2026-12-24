@@ -1,6 +1,6 @@
 # 仓颉生命健康与医学 Skill 总索引
 
-共 59 册，按文件名字序编为 p001–p059。各册索引随蒸馏进度建立。
+共 75 册：p001–p059 为原 59 册（按文件名字序），p060–p075 为「农业与食品科学卷」16 册（按源稿目录序）。各册索引随蒸馏进度建立。
 
 - **AASM《成人失眠CBT-I指南》** → [书目索引](books/p001-cheng-ren-shi-mian-cbt-i/SKILL-INDEX.md)
 - **ACSM《运动测试与处方指南》** → [书目索引](books/p002-yun-dong-ce-shi-yu-chu-fang/SKILL-INDEX.md)
@@ -61,3 +61,24 @@
 - **阿图·葛文德《最好的告别》** → [书目索引](books/p057-zui-hao-de-gao-bie/SKILL-INDEX.md)
 - **马修·沃克《我们为什么要睡觉》** → [书目索引](books/p058-wo-men-wei-shen-me-yao-shui/SKILL-INDEX.md)
 - **鲁道夫·魏尔啸《细胞病理学》** → [书目索引](books/p059-xi-bao-bing-li-xue/SKILL-INDEX.md)
+
+## 农业与食品科学卷（16 册，p060–p075）
+
+本卷与生命健康与医学同处一库：前半问「人怎么活得更久、更少病」，本卷问「食物从哪来、凭什么安全、凭什么好吃」。逐册索引如下。
+
+- **L.T.埃文斯《作物进化、适应性与产量》** → [书目索引](books/p060-zuo-wu-jin-hua-shi-ying-xing-yu-chan-liang/SKILL-INDEX.md)
+- **亚斯敏·莫塔杰米（编）《食品安全管理》** → [书目索引](books/p061-shi-pin-an-quan-guan-li/SKILL-INDEX.md)
+- **哈罗德·麦吉《食物与厨艺：厨房里的科学与文化》** → [书目索引](books/p062-shi-wu-yu-chu-yi-chu-fang-li-de-ke-xue-yu-wen-hua/SKILL-INDEX.md)
+- **威廉·弗雷泽、丹尼斯·韦斯特霍夫《食品微生物学》** → [书目索引](books/p063-shi-pin-wei-sheng-wu-xue/SKILL-INDEX.md)
+- **尼尔·布雷迪、雷·韦尔《土壤的性质与管理》** → [书目索引](books/p064-tu-rang-de-xing-zhi-yu-guan-li/SKILL-INDEX.md)
+- **徐光启《农政全书》** → [书目索引](books/p065-nong-zheng-quan-shu/SKILL-INDEX.md)
+- **斯蒂芬·格利斯曼《农业生态学：可持续食物系统的生态学》** → [书目索引](books/p066-nong-ye-sheng-tai-xue-ke-chi-xu-shi-wu-xi-tong-de-sheng-tai-xue/SKILL-INDEX.md)
+- **朱尔斯·普雷蒂《农业生态学：可持续农业与食物系统》** → [书目索引](books/p067-nong-ye-sheng-tai-xue-ke-chi-xu-nong-ye-yu-shi-wu-xi-tong/SKILL-INDEX.md)
+- **林肯·泰兹等《植物生理学与发育生物学》** → [书目索引](books/p068-zhi-wu-sheng-li-xue-yu-fa-yu-sheng-wu-xue/SKILL-INDEX.md)
+- **瓦茨拉夫·斯米尔《喂养世界：二十一世纪的挑战》** → [书目索引](books/p069-wei-yang-shi-jie-er-shi-yi-shi-ji-de-tiao-zhan/SKILL-INDEX.md)
+- **诺曼·波特、约瑟夫·霍奇基斯《食品科学》** → [书目索引](books/p070-shi-pin-ke-xue/SKILL-INDEX.md)
+- **贾思勰《齐民要术》** → [书目索引](books/p071-qi-min-yao-shu/SKILL-INDEX.md)
+- **达莫达兰、帕金《芬尼玛食品化学》** → [书目索引](books/p072-fen-ni-ma-shi-pin-hua-xue/SKILL-INDEX.md)
+- **霍斯特·马希纳《高等植物的矿质营养》** → [书目索引](books/p073-gao-deng-zhi-wu-de-kuang-zhi-ying-yang/SKILL-INDEX.md)
+- **马里昂·内斯特尔《食品政治学：食品工业如何影响营养与健康》** → [书目索引](books/p074-shi-pin-zheng-zhi-xue-shi-pin-gong-ye-ru-he-ying-xiang-ying-yang-yu-jian-kang/SKILL-INDEX.md)
+- **鲍勃·布坎南等《植物生物化学与分子生物学》** → [书目索引](books/p075-zhi-wu-sheng-wu-hua-xue-yu-fen-zi-sheng-wu-xue/SKILL-INDEX.md)
