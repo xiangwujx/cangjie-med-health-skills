@@ -51,9 +51,9 @@
 | 43 | 牧田善二《饮食术1、2：实践宝典》 | 已蒸馏 8 张 | `books/p043-yin-shi-shu-1-2-shi-jian/` |
 | 44 | 石黑成治《少食生活》 | 已蒸馏 9 张 | `books/p044-shao-shi-sheng-huo/` |
 | 45 | 米格尔·埃尔南、詹姆斯·罗宾斯《因果推断：What If》 | 待蒸馏 | `books/p045-yin-guo-tui-duan-what-if/` |
-| 46 | 约翰·斯诺《论霍乱的传播方式》 | 待蒸馏 | `books/p046-lun-huo-luan-de-chuan-bo/` |
-| 47 | 约翰·瑞迪《运动改造大脑》 | 待蒸馏 | `books/p047-yun-dong-gai-zao-da-nao/` |
-| 48 | 罗伯特·萨波斯基《为什么斑马不得胃溃疡》 | 待蒸馏 | `books/p048-wei-shen-me-ban-ma-bu-de/` |
+| 46 | 约翰·斯诺《论霍乱的传播方式》 | 已蒸馏 8 张 | `books/p046-lun-huo-luan-de-chuan-bo/` |
+| 47 | 约翰·瑞迪《运动改造大脑》 | 已蒸馏 9 张 | `books/p047-yun-dong-gai-zao-da-nao/` |
+| 48 | 罗伯特·萨波斯基《为什么斑马不得胃溃疡》 | 已蒸馏 8 张 | `books/p048-wei-shen-me-ban-ma-bu-de/` |
 | 49 | 罗斯曼等《现代流行病学》 | 待蒸馏 | `books/p049-xian-dai-liu-xing-bing-xue/` |
 | 50 | 范·图勒肯《超加工人群》 | 待蒸馏 | `books/p050-chao-jia-gong-ren-qun/` |
 | 51 | 迈克尔·格雷格《救命！逆转和预防致命疾病的科学饮食》 | 待蒸馏 | `books/p051-jiu-ming-ni-zhuan-he-yu/` |
