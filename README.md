@@ -18,9 +18,9 @@
 | 10 | Selye《应激》 | 已蒸馏 9 张 | `books/p010-ying-ji/` |
 | 11 | T·柯林·坎贝尔《救命饮食：中国健康调查报告》 | 已蒸馏 10 张 | `books/p011-jiu-ming-yin-shi-zhong-guo/` |
 | 12 | Veronese 2018《膳食纤维与健康结局》 | 已蒸馏 10 张 | `books/p012-shan-shi-xian-wei-yu-jian/` |
-| 13 | WHO《用一代人时间弥合差距》 | 待蒸馏 | `books/p013-yong-yi-dai-ren-shi-jian-mi/` |
-| 14 | de Grey《终结衰老》 | 待蒸馏 | `books/p014-zhong-jie-shuai-lao/` |
-| 15 | 《中国居民膳食指南（2022）》 | 待蒸馏 | `books/p015-zhong-guo-ju-min-shan-shi/` |
+| 13 | WHO《用一代人时间弥合差距》 | 已蒸馏 10 张 | `books/p013-yong-yi-dai-ren-shi-jian-mi/` |
+| 14 | de Grey《终结衰老》 | 已蒸馏 10 张 | `books/p014-zhong-jie-shuai-lao/` |
+| 15 | 《中国居民膳食指南（2022）》 | 已蒸馏 10 张 | `books/p015-zhong-guo-ju-min-shan-shi/` |
 | 16 | 《黄帝内经》 | 待蒸馏 | `books/p016-huang-di-nei-jing/` |
 | 17 | 世界卫生组织《身体活动与久坐行为指南》 | 待蒸馏 | `books/p017-shen-ti-huo-dong-yu-jiu-zuo/` |
 | 18 | 中村丁次《临床营养学家中村丁次解读日本营养》 | 待蒸馏 | `books/p018-lin-chuang-ying-yang-xue/` |
