@@ -1,7 +1,7 @@
 # 《中国居民膳食指南（2022）》 · Skill 索引
 
 - 源稿：`《中国居民膳食指南（2022）》LY.md`
-- 卡片数：10
+- 卡片数：9
 
 | # | Skill | 名称 | 何时用 |
 |---|---|---|---|
@@ -14,4 +14,3 @@
 | 7 | `cangjie-collective-guideline` | 近百位专家，三年，一本书 | 这是集体判断，不是个人观点。 |
 | 8 | `cangjie-population-reference` | 群体参考，不是个人处方 | 落到个人，要看疾病与活动量。 |
 | 9 | `cangjie-revision-cycle` | 指南会过期，得定期改 | 1989 到 2022，改了五版。 |
-| 10 | `cangjie-anchor-structure` | 锚点：准则与宝塔 | 锚第几条准则，别编页码。 |
