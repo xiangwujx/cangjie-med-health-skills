@@ -5,7 +5,7 @@ description: |
 source_book: 《中国居民膳食指南（2022）》
 source_chapter: 版本边界
 tags: [china-diet, version, revision, cangjie]
-related_skills: [cangjie-collective-guideline, cangjie-anchor-structure]
+related_skills: [cangjie-collective-guideline]
 ---
 
 # 指南会过期，得定期改
@@ -52,7 +52,6 @@ related_skills: [cangjie-collective-guideline, cangjie-anchor-structure]
 ## 相关 Skills
 
 - `cangjie-collective-guideline`
-- `cangjie-anchor-structure`
 
 ## 审计信息
 
